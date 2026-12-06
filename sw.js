@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alnoor-football-2026-v17';
+const CACHE_NAME = 'alnoor-football-2026-v18';
 const ASSETS = [
   './',
   './index.html',
