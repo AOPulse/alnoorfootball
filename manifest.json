@@ -23,6 +23,12 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
+  ],
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://aopulse.github.io/alnoorfootball/manifest.json"
+    }
   ]
 }
 
